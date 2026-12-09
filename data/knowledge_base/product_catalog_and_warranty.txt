@@ -1,0 +1,19 @@
+[SAMPLE DEMO POLICY — NOT AN ACTUAL BINDING BUSINESS POLICY]
+Document Title: NovaMart Sample Product Catalog & Warranty Guide
+Version: 2026.1 (Sample Knowledge Base)
+
+1. Featured Sample Products
+- NovaSound Pro Wireless Headphones ($179.99): Active Noise Cancellation (ANC), Bluetooth 5.3 (up to 30 ft / 10 m range), 40-hour battery life (ANC off) / 28 hours (ANC on), USB-C fast charging (10 min = 4 hours playback), includes carrying case, USB-C cable, and 3.5mm audio cable.
+- SmartFit Watch Series 4 ($149.99): 5ATM water resistance (swim-ready up to 50m), 7-day battery life, heart-rate and sleep tracking, compatible with iOS 15+ and Android 10+.
+- ErgoChair Pro ($389.00): Breathable mesh backrest, adjustable lumbar support, 4D armrests, weight capacity up to 300 lbs (136 kg), 5-year structural frame warranty.
+- AeroDesk LED Lamp ($64.99): Stepless dimming, 5 color temperature presets (2700K–6500K), built-in 15W Qi wireless charging pad (compatible with Qi-enabled iOS and Android devices), available in Matte Black and Brushed Silver.
+- PureAir HEPA-13 Purifier ($129.99): True HEPA-13 filtration capturing 99.97% of 0.3-micron particles, covers rooms up to 350 sq ft, replacement filters recommended every 6 months.
+
+2. Manufacturer & NovaMart Warranty Coverage
+- Standard Electronics Warranty: 1-year limited warranty covering manufacturing defects in materials and workmanship from the original delivery date.
+- ErgoChair Furniture Warranty: 5-year frame and gas-lift cylinder warranty; 2-year fabric/mesh wear warranty.
+- Exclusions: Physical drop damage, liquid submersion (for non-waterproof items), unauthorized repairs, and normal battery degradation are not covered under warranty.
+
+3. Account & Security Features
+- Customers can create an account or check out as a guest.
+- Registered accounts support Two-Factor Authentication (2FA) via authenticator app or email verification, order history lookup, saved addresses, and self-service data deletion requests from Account Settings > Privacy.

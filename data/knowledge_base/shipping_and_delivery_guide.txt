@@ -1,0 +1,30 @@
+[SAMPLE DEMO POLICY — NOT AN ACTUAL BINDING BUSINESS POLICY]
+Document Title: NovaMart Shipping & Delivery Guide
+Version: 2026.1 (Sample Knowledge Base)
+
+1. Order Processing Time
+All in-stock orders placed before 2:00 PM CST (Monday–Friday) are processed and packed the same business day. Orders placed after 2:00 PM CST, on weekends, or on federal holidays begin processing the next business day.
+
+2. Domestic Shipping Options (Contiguous US)
+- Standard Ground Shipping: 3–5 business days after dispatch. Free on orders of $49 or more; $5.99 flat rate for orders under $49.
+- Expedited 2-Day Shipping: 2 business days after dispatch. Flat rate $14.99.
+- Overnight Priority Shipping: 1 business day after dispatch (must order before 1:00 PM CST). Flat rate $24.99.
+
+3. Alaska, Hawaii, PO Boxes & APO/FPO
+Deliveries to Alaska, Hawaii, US territories, PO Boxes, and APO/FPO military addresses ship via USPS Priority and typically take 5–9 business days. Overnight shipping is not available for PO Boxes.
+
+4. International Shipping
+NovaMart ships to Canada, the UK, the EU, Australia, and Japan.
+- International Standard: 7–14 business days ($19.99 flat rate, free over $150).
+- International Express: 3–6 business days ($39.99 flat rate).
+- Customs, VAT, and import duties may apply depending on the destination country and are calculated at checkout when DDP (Delivered Duty Paid) is supported, or collected by the local courier upon arrival.
+
+5. Tracking Your Order
+Once your order ships, you receive a shipping confirmation email containing your carrier (UPS, FedEx, USPS, or DHL) and tracking number. Tracking events can take up to 24 hours to appear after the shipping label is created.
+
+6. Missing, Delayed, or "Delivered Not Received" Packages
+- If tracking says "Delivered" but you cannot locate the parcel, check porches, side doors, mailrooms, and neighbors, and wait 24 hours as carriers occasionally scan parcels early.
+- If the package has not appeared after 24 hours—or if tracking has had no movement for 5 consecutive business days—open a Support Ticket with your Order ID so our team can file a carrier trace and arrange a replacement or refund.
+
+7. Address Changes & Order Modifications
+Shipping addresses can only be updated before the order enters "Packed/Shipped" status (typically within 60 minutes of ordering). Contact support immediately with your Order ID to request an address correction.

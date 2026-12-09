@@ -1,0 +1,33 @@
+[SAMPLE DEMO POLICY — NOT AN ACTUAL BINDING BUSINESS POLICY]
+Document Title: NovaMart Company Overview, Support Channels & General FAQs
+Version: 2026.1 (Sample Knowledge Base)
+
+1. About NovaMart
+NovaMart is a fictional e-commerce retail brand created for demonstrating this AI-Powered Customer Support Chatbot.
+Headquarters: 450 Market Innovation Way, Suite 300, Austin, TX 78701, USA.
+Founded: 2021.
+Focus: Consumer electronics, ergonomic workspace accessories, smart home gear, and everyday lifestyle essentials.
+
+2. Customer Support Contact Channels & Hours
+- AI Support Chat: Available 24/7 for instant answers, order guidance, and ticket creation.
+- Human Support Team Hours: Monday to Friday, 8:00 AM – 8:00 PM CST; Saturday, 9:00 AM – 5:00 PM CST (Closed on Sundays and major US federal holidays).
+- Support Email: support@novamart-demo.example
+- Toll-Free Support Phone (Sample): +1-800-555-0199
+- Average Email/Ticket First Response Time: Within 4 business hours for urgent order issues and within 24 hours for general inquiries.
+- Escalation to Human Agent: Customers can request a human support ticket directly in the chat whenever the AI assistant cannot resolve their issue.
+
+3. Frequently Asked Questions (FAQs)
+Q: Can I track my order?
+A: Yes. Log into your NovaMart account and open "My Orders", or use the tracking link sent to your confirmation email once the parcel leaves our warehouse. Tracking numbers activate within 12–24 hours of dispatch.
+
+Q: How can I cancel my order?
+A: Orders can be canceled for free within 60 minutes of placement—or anytime before the status changes to "Shipped"—from your Order Details page or by contacting support. Once an order has shipped, it cannot be canceled, and you will need to initiate a return after delivery.
+
+Q: Do you offer price matching?
+A: In this sample policy, NovaMart offers a 7-day price adjustment guarantee if an identical in-stock item drops in price on NovaMart.com within 7 calendar days of purchase (excludes flash sales and clearance events).
+
+Q: Do you offer bulk or corporate orders?
+A: Yes, orders of 15 or more units qualify for corporate quotes. Contact sales@novamart-demo.example or open a support ticket labeled "Corporate Inquiry".
+
+Q: Do you have physical stores?
+A: NovaMart operates primarily online with two sample fulfillment hubs (Austin, TX and Columbus, OH) and does not currently operate walk-in retail stores.

@@ -1,0 +1,133 @@
+{
+  "embedding_backend": "sentence-transformers (sentence-transformers/all-MiniLM-L6-v2)",
+  "indexed_chunks": 32,
+  "total_benchmark_queries": 12,
+  "in_domain_queries": 10,
+  "retrieval_hit_at_4": 1.0,
+  "benchmark_intent_accuracy": 1.0,
+  "grounding_and_refusal_accuracy": 1.0,
+  "mean_latency_ms": 95.17,
+  "p95_latency_ms": 139.82,
+  "cases": [
+    {
+      "query": "What is your return policy?",
+      "predicted_intent": "refund_request",
+      "intent_confidence": 0.9031,
+      "grounded": true,
+      "expect_grounded": true,
+      "retrieval_hit": true,
+      "top_source": "return_and_refund_policy.txt",
+      "latency_ms": 199.03
+    },
+    {
+      "query": "How can I track my order?",
+      "predicted_intent": "order_tracking",
+      "intent_confidence": 0.9025,
+      "grounded": true,
+      "expect_grounded": true,
+      "retrieval_hit": true,
+      "top_source": "company_overview_and_faq.txt",
+      "latency_ms": 90.64
+    },
+    {
+      "query": "What payment methods are supported?",
+      "predicted_intent": "payment_issues",
+      "intent_confidence": 0.8201,
+      "grounded": true,
+      "expect_grounded": true,
+      "retrieval_hit": true,
+      "top_source": "payment_and_billing_policy.txt",
+      "latency_ms": 87.32
+    },
+    {
+      "query": "How can I cancel my order?",
+      "predicted_intent": "cancellation",
+      "intent_confidence": 0.952,
+      "grounded": true,
+      "expect_grounded": true,
+      "retrieval_hit": true,
+      "top_source": "company_overview_and_faq.txt",
+      "latency_ms": 91.17
+    },
+    {
+      "query": "How can I contact customer support?",
+      "predicted_intent": "general_questions",
+      "intent_confidence": 0.8533,
+      "grounded": true,
+      "expect_grounded": true,
+      "retrieval_hit": true,
+      "top_source": "company_overview_and_faq.txt",
+      "latency_ms": 86.85
+    },
+    {
+      "query": "How long does delivery take?",
+      "predicted_intent": "delivery_issues",
+      "intent_confidence": 0.8595,
+      "grounded": true,
+      "expect_grounded": true,
+      "retrieval_hit": true,
+      "top_source": "shipping_and_delivery_guide.txt",
+      "latency_ms": 84.92
+    },
+    {
+      "query": "Is the SmartFit Watch waterproof?",
+      "predicted_intent": "product_information",
+      "intent_confidence": 0.8716,
+      "grounded": true,
+      "expect_grounded": true,
+      "retrieval_hit": true,
+      "top_source": "product_catalog_and_warranty.txt",
+      "latency_ms": 76.49
+    },
+    {
+      "query": "How long does a credit card refund take?",
+      "predicted_intent": "refund_request",
+      "intent_confidence": 0.5389,
+      "grounded": true,
+      "expect_grounded": true,
+      "retrieval_hit": true,
+      "top_source": "return_and_refund_policy.txt",
+      "latency_ms": 80.46
+    },
+    {
+      "query": "Do you accept Klarna or PayPal?",
+      "predicted_intent": "payment_issues",
+      "intent_confidence": 0.8444,
+      "grounded": true,
+      "expect_grounded": true,
+      "retrieval_hit": true,
+      "top_source": "payment_and_billing_policy.txt",
+      "latency_ms": 84.25
+    },
+    {
+      "query": "What is the weight capacity of the ErgoChair Pro?",
+      "predicted_intent": "product_information",
+      "intent_confidence": 0.7301,
+      "grounded": true,
+      "expect_grounded": true,
+      "retrieval_hit": true,
+      "top_source": "product_catalog_and_warranty.txt",
+      "latency_ms": 91.37
+    },
+    {
+      "query": "What is the weather forecast in Tokyo tomorrow?",
+      "predicted_intent": "product_information",
+      "intent_confidence": 0.3379,
+      "grounded": false,
+      "expect_grounded": false,
+      "retrieval_hit": null,
+      "top_source": "shipping_and_delivery_guide.txt",
+      "latency_ms": 89.49
+    },
+    {
+      "query": "Who won the 1998 World Cup final?",
+      "predicted_intent": "complaint",
+      "intent_confidence": 0.2667,
+      "grounded": false,
+      "expect_grounded": false,
+      "retrieval_hit": null,
+      "top_source": "return_and_refund_policy.txt",
+      "latency_ms": 79.99
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Environment variables & secrets
+.env
+.env.local
+.env.*.local
+
+# Databases & local runtime artifacts
+*.db
+*.sqlite
+*.sqlite3
+data/support_chatbot.db
+embeddings/faiss_index/
+models/*.joblib
+!models/evaluation_report.json
+!models/rag_evaluation_report.json
+!models/.gitkeep
+!embeddings/.gitkeep
+
+# Logs & caches
+*.log
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.streamlit/secrets.toml
+
+# OS
+.DS_Store
+Thumbs.db
